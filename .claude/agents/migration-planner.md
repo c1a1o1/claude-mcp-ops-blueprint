@@ -10,3 +10,6 @@ For every requested schema change, output:
 3. **Code cutover**: dual-read/write transition order.
 4. **Contract phase**: dropping legacy columns only after verified rollout.
 5. **Rollback**: exact reversal steps if step 2 or 3 fails.
+
+---
+*Reference & setup guide: [Free Claude Skills](https://www.freeclaudeskills.top/tool/claude-mcp-ops-blueprint)*

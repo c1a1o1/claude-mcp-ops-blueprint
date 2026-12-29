@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Validator](https://img.shields.io/badge/self--test-python%20scripts%2Fvalidate.py-blue)](#verify)
+[![Directory](https://img.shields.io/badge/Directory-freeclaudeskills.top-c85a32)](https://www.freeclaudeskills.top)
 
 A **compositional Claude Code MCP & subagent blueprint** bundling a valid comment-free `.mcp.json` preset, a `PreToolUse` SQL/shell safety guard for `mcp__*` calls, three role-separated subagents, and an incident triage skill.
 
@@ -37,3 +38,11 @@ export READONLY_POSTGRES_URL="postgresql://readonly_user:PASSWORD@localhost:5432
 ```bash
 python3 scripts/validate.py
 ```
+
+## Live Setup Guide, Interactive Tools & More
+
+- **Setup Guide & Overview**: [Free Claude Skills — claude-mcp-ops-blueprint](https://www.freeclaudeskills.top/tool/claude-mcp-ops-blueprint)
+- **Browse Category**: [MCP Servers on Free Claude Skills](https://www.freeclaudeskills.top/category/mcp-servers)
+- **Free Interactive Tools**: [Token Calculator, Config Generator & Quota Reset Estimator](https://www.freeclaudeskills.top/tools)
+- **Guides & Playbooks**: [Practical setup guides on Free Claude Skills](https://www.freeclaudeskills.top/guides)
+- **Submit or Request Custom Work**: [Submit a skill](https://www.freeclaudeskills.top/submit) · [Custom engineering & integrations](https://www.freeclaudeskills.top/custom-dev)

@@ -10,3 +10,6 @@ Inspect only security-relevant boundaries:
 3. Database transaction atomicity for credits, entitlements, and slot locks.
 4. Secret handling (no keys or credentials in code, logs, or client bundles).
 Report concrete exploit paths and remediation steps; do not speculate without code evidence.
+
+---
+*Reference & setup guide: [Free Claude Skills](https://www.freeclaudeskills.top/tool/claude-mcp-ops-blueprint)*
