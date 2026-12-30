@@ -33,6 +33,8 @@ Set required environment variables before enabling Postgres MCP:
 export READONLY_POSTGRES_URL="postgresql://readonly_user:PASSWORD@localhost:5432/app"
 ```
 
+> **More in this category:** Browse **105+ free Claude MCP Servers** (848+ total in the directory) on [Free Claude Skills](https://www.freeclaudeskills.top/category/mcp-servers).
+
 ## Verify
 
 ```bash
